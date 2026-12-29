@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic",
+    sans-serif;
+}
+
+body {
+  min-height: 100svh;
+  background: linear-gradient(160deg, #f8fafc, #e0f2fe) fixed;
+  color: #1e293b;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
